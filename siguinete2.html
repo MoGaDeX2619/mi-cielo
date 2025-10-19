@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Cielo - Segunda Carta</title>
+  <link rel="stylesheet" href="siguiente2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+   
+</style>
+</head>
+<body>
+  <div id="card2">
+    <div class="side one"></div>
+    <div class="side two">
+      <h2>Eres todo lo que tengo</h2>
+      <p> eso me hizo pensar mucho sin importar lo que me hayan dicho no puedo estar sin ti y ahora se que tienes razon cuando me dices 
+        todo lo que me dices, cuando me regañas y cuando me pides que con gestos que me quede.
+        Perdoname mi cielo, perdon por ser tan tonto. <br>
+        Se que no soy esa persona que quieres pero si lo puedo ser, tu dices que me obligas y creeme que no lo hago por que te amo 
+        y tu muy bien lo sabes pero eres el amor de mi vida y no quiero que te pase nada como tambien pense que me podia alejar de ustedes pero cres que de ti no 
+        me duele ?
+        claro que me duele y muchisimo asi como le dije a tu mama, yo te amo, te amo de la manera en la que nunca habia amado y tal vez si tu mama ve esto dira que 
+        es parla pero no, son mis sentimientos y tu mas que nadie los conoces. <br>
+        Te pido perdon por que me odio a mi y asi como me odio me lastimo a mi mismo y a la persona que amo. <br>
+        No quiero que te vallas de mi lado, pero no te puedo obligar a quedarte conmigo. <br>
+        Pero si te pido de rodillas perdon, esto no es un juego ni mucho menos eres un juguete para mi pero los dos nos sentimos mal y quiero que sepas que te entendi 
+        en el transcaribe creo que no te tenia que dejarte ir, me tenia que haber quedado. <br>
+      Si lee esto tu hermana y tu mama tambien les pido perdon por que crei que estaba haciendo un bien, cuando en ralidad devi buscar otra decición mucho mejor,devi 
+      abrarzarte mas en ese momento cuando estabmos en el portal.
+      <br>
+      <br>
+      Cileo, Señora argenida y Camila <br>
+      perdon enserio y tal vez mis deciciones hicieron llorar a la princesa de ustedes, pero enserio lo siento, solo queria proteger a la persona que amo <br>
+      por que enserio TE AMO 3 MILLONES 🩵🩷
+
+    </p>
+      
+      <div class="botones-carta">
+       
+        <a href="siguiente3.html" class="boton">Siguiente Carta</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="hearts-container"></div>
+
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js'></script>
+  <script>
+    // Mantenemos los corazones flotantes
+    $(document).ready(function() {
+      createHearts();
+    });
+
+    // Función para crear corazones flotantes
+    function createHearts() {
+      const container = document.getElementById('hearts-container');
+      if (!container) return; 
+      
+      const heartCount = 100;
+
+      for (let i = 0; i < heartCount; i++) {
+        setTimeout(() => {
+          const heart = document.createElement('div');
+          heart.className = 'heart'; 
+          
+          const left = Math.random() * 100;
+          const size = 15 + Math.random() * 20;
+          const duration = 10 + Math.random() * 20;
+          const delay = Math.random() * 5;
+          
+          heart.style.left = `${left}%`;
+          heart.style.width = `${size}px`;
+          heart.style.height = `${size}px`;
+          heart.style.animationDuration = `${duration}s`;
+          heart.style.animationDelay = `${delay}s`;
+          
+          container.appendChild(heart);
+        }, i * 300);
+      }
+    }
+
+    
+  </script>
+</body>
+</html>

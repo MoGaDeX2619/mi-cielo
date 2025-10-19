@@ -1,0 +1,203 @@
+/* 🌸 Estilos específicos para la segunda carta */
+#card2 {
+  height: 500px;
+  width: 800px;
+  margin: 5em auto;
+  position: relative;
+  display: flex;
+  visibility: visible;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  }
+  
+  /* LADO IZQUIERDO */
+  .side.one {
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+  width: 50%;
+  height: 100%;
+  border-radius: 10px 0 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 2em;
+  z-index: 2;
+  box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .side.one::before {
+  content: "Mi cielo";
+  font-family: 'Dancing Script', cursive;
+  font-size: 3em;
+  text-align: center;
+  padding: 20px;
+  opacity: 0.9;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* LADO DERECHO */
+  .side.two {
+  background: #fff9f9;
+  width: 50%;
+  height: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+  border-radius: 0 10px 10px 0;
+  overflow-y: auto;
+  font-family: 'Roboto', sans-serif;
+  }
+  
+  .side.two h2 {
+  color: #ff6b8b;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.5em;
+  }
+  
+  .side.two p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  color: #555;
+  }
+  
+  /* BOTONES */
+  .botones-carta {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+  }
+  
+  .boton {
+  background: linear-gradient(45deg, #ff6b8b, #ff8e9e);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-family: 'Roboto', sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .boton:hover {
+  background: linear-gradient(45deg, #ff4d73, #ff6b8b);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .boton:active {
+  transform: translateY(1px);
+  }
+  
+  /* 💞 CORAZONES FLOTANTES */
+  #hearts-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+  overflow: hidden;
+  }
+  
+  #hearts-container .heart {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23ff6b6b"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>') no-repeat center center;
+  background-size: contain;
+  opacity: 0.6;
+  animation: float 15s linear infinite;
+  bottom: -50px;
+  }
+  
+  @keyframes float {
+  0% {
+  transform: translateY(0) scale(0.5);
+  opacity: 0;
+  }
+  10% {
+  opacity: 0.6;
+  }
+  90% {
+  opacity: 0.6;
+  }
+  100% {
+  transform: translateY(-100vh) scale(1);
+  opacity: 0;
+  }
+  }
+  
+  /* 🌈 RESPONSIVE DESIGN */
+  @media (max-width: 900px) {
+  #card2 {
+  flex-direction: column;
+  width: 90%;
+  height: auto;
+  margin: 2em auto;
+  }
+  
+  .side.one,
+  .side.two {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  }
+  
+  .side.one {
+  font-size: 1.8em;
+  padding: 2rem 0;
+  }
+  
+  .side.two {
+  padding: 1.5rem;
+  }
+  
+  .side.two h2 {
+  font-size: 2em;
+  }
+  
+  .side.two p {
+  font-size: 1em;
+  }
+  
+  .boton {
+  padding: 10px 20px;
+  font-size: 15px;
+  }
+  }
+  
+  /* 📱 Ajuste adicional para pantallas pequeñas */
+  @media (max-width: 480px) {
+  #card2 {
+  width: 95%;
+  margin: 1em auto;
+  }
+  
+  .side.one::before {
+  font-size: 2.2em;
+  }
+  
+  .side.two h2 {
+  font-size: 1.6em;
+  }
+  
+  .side.two p {
+  font-size: 0.95em;
+  }
+  
+  .boton {
+  font-size: 14px;
+  padding: 8px 16px;
+  }
+  }
+  

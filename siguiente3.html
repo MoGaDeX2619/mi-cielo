@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Ti, Mi Amor</title>
+  <link rel="stylesheet" href="siguiente3.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="video-container">
+    <h1>Solo prestale atención y cierras los ojos cuando lo repitas </h1>
+    <video controls>
+      <source src="redpandacompress_redpandacompress_InShot_20251019_121330632.mp4" type="video/mp4">
+      Tu navegador no soporta el elemento de video.
+    </video>
+    <div class="botones-carta">
+      
+      <a href="index.html" class="boton">Inicio</a>
+    </div>
+  </div>
+
+  ...
+  <div id="hearts-container"></div>
+
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js'></script>
+  <script>
+    // Función para crear corazones flotantes (la misma que tienes en script.js)
+    function createHearts() {
+      const container = document.getElementById('hearts-container');
+      if (!container) return; 
+      
+      const heartCount = 100; // Número de corazones
+
+      for (let i = 0; i < heartCount; i++) {
+        setTimeout(() => {
+          const heart = document.createElement('div');
+          heart.className = 'heart'; 
+          
+          const left = Math.random() * 100;
+          const size = 15 + Math.random() * 20;
+          const duration = 10 + Math.random() * 20;
+          const delay = Math.random() * 5;
+          
+          heart.style.left = `${left}%`;
+          heart.style.width = `${size}px`;
+          heart.style.height = `${size}px`;
+          heart.style.animationDuration = `${duration}s`;
+          heart.style.animationDelay = `${delay}s`;
+
+          container.appendChild(heart);
+        }, i * 200); // Espaciamos la creación de los corazones
+      }
+    }
+
+    $(document).ready(function() {
+      // 🩷 CRÍTICO: Ejecutar la función al cargar la página
+      createHearts(); 
+    });
+  </script>
+</body>
+</html>
